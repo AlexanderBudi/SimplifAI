@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0f;
+  --foreground: #ededed;
+  --sidebar-bg: #06060a;
+  --sidebar-border: #1a1a2e;
+  --canvas-bg: #0d0d14;
+  --accent-blue: #3b82f6;
+  --accent-violet: #8b5cf6;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --hover-bg: #1a1a2e;
+  --active-bg: #1e1b4b;
+  --success-green: #10b981;
+  --warning-orange: #f59e0b;
+  --danger-red: #ef4444;
+}
+
+@theme {
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-canvas-bg: var(--canvas-bg);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-violet: var(--accent-violet);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-hover-bg: var(--hover-bg);
+  --color-active-bg: var(--active-bg);
+  --color-success-green: var(--success-green);
+  --color-warning-orange: var(--warning-orange);
+  --color-danger-red: var(--danger-red);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1a1a2e transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #1a1a2e;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #2a2a3e;
+}
+
+/* ===== KaTeX Styles ===== */
+.katex { font-size: 1.1em; }
+.katex-display {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.05);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.katex-display > .katex {
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* ===== Chat Message Styles ===== */
+.chat-content {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.chat-content p {
+  margin: 0 0 8px 0;
+  line-height: 1.6;
+}
+
+.chat-content p:last-child {
+  margin-bottom: 0;
+}
+
+.chat-content code {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.chat-content pre {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 8px 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chat-content pre code {
+  background: none;
+  padding: 0;
+}
+
+/* ===== Pomodoro Timer Styles ===== */
+.pomodoro-ring {
+  transition: stroke-dasharray 0.5s ease;
+}
+
+/* ===== TTS Controls ===== */
+.tts-btn {
+  transition: all 0.2s ease;
+}
+
+.tts-btn:hover {
+  transform: scale(1.1);
+}
+
+.tts-btn.playing {
+  animation: pulse-glow 1.5s infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 4px rgba(139, 92, 246, 0.4); }
+  50% { box-shadow: 0 0 12px rgba(139, 92, 246, 0.8); }
+}
+
+/* ===== Slider Styles ===== */
+.slider-track {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #1a1a2e;
+  outline: none;
+  cursor: pointer;
+}
+
+.slider-track::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.slider-track::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+.slider-track::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  cursor: pointer;
+  border: none;
+}
+
+/* ===== Idle Detection Overlay ===== */
+.idle-overlay {
+  animation: fade-in 0.3s ease;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ===== Calibration Badge ===== */
+.calibration-badge {
+  animation: slide-in 0.3s ease;
+}
+
+@keyframes slide-in {
+  from { transform: translateX(-10px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* ===== Notification Animations ===== */
+@keyframes notif-bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+.notif-bounce {
+  animation: notif-bounce 1s;
+}
+
+/* ===== Responsive Utilities ===== */
+@media (max-width: 768px) {
+  .sidebar-desktop {
+    display: none;
+  }
+}
