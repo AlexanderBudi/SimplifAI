@@ -10,13 +10,13 @@ export default function IntroductoryView() {
         <div className="text-center space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full" style={{ backgroundColor: "rgba(139, 92, 246, 0.1)", border: "1px solid rgba(139, 92, 246, 0.2)" }}>
             <Sparkles className="w-4 h-4 text-accent-violet" />
-            <span className="text-sm font-medium" style={{ color: "#c4b5fd" }}>Welcome to Agnes AI</span>
+            <span className="text-sm font-medium" style={{ color: "#c4b5fd" }}>Welcome to SimplifAI</span>
           </div>
           <h1 className="text-3xl font-bold" style={{ color: "#f1f5f9" }}>
             Your Intelligent Study Companion
           </h1>
           <p className="text-base max-w-2xl mx-auto" style={{ color: "#94a3b8" }}>
-            Agnes AI adapts to how you learn best. Here's a quick overview of how to get started and make the most of your study sessions.
+            SimplifAI adapts to how you learn best. Here's a quick overview of how to get started and make the most of your study sessions.
           </p>
         </div>
 
@@ -66,7 +66,7 @@ export default function IntroductoryView() {
               { icon: "🎯", title: "Learning Style Calibration", desc: "The first 4 interactions with each subject calibrate to your preferred learning style. After that, you choose your favorite." },
               { icon: "📊", title: "Adaptive Teaching", desc: "High Visual? Expect diagrams and spatial analogies. High Kinesthetic? You'll get hands-on examples and real-world activities." },
               { icon: "🔄", title: "Active Recall", desc: "Every 4 messages, the app prompts you to review using the Feynman Technique or Blurting Method for better retention." },
-              { icon: "🔔", title: "Idle Detection", desc: "If you're in focus mode and inactive for too long, Agnes will audibly ask 'You still there?' to bring you back." },
+              { icon: "🔔", title: "Idle Detection", desc: "If you're in focus mode and inactive for too long, SimplifAI will audibly ask 'You still there?' to bring you back." },
               { icon: "📝", title: "Math Rendering", desc: "All mathematical expressions using LaTeX are beautifully rendered. Use $...$ for inline and $$...$$ for display math." },
               { icon: "🎧", title: "Text-to-Speech", desc: "Every AI response has audio controls: Play, Pause, Skip +5s, Skip -5s. Perfect for multitasking or auditory learners." },
             ].map((feature, i) => (
@@ -141,7 +141,7 @@ export default function IntroductoryView() {
           
           <div className="p-5 rounded-xl border space-y-4" style={{ backgroundColor: "rgba(139, 92, 246, 0.05)", borderColor: "rgba(139, 92, 246, 0.15)" }}>
             <p className="text-sm" style={{ color: "#cbd5e1" }}>
-              When you start learning with a new teacher, Agnes AI spends the first <strong style={{ color: "#e2e8f0" }}>4 interactions</strong> figuring out your preferred learning style. Here's how it works:
+              When you start learning with a new teacher, SimplifAI spends the first <strong style={{ color: "#e2e8f0" }}>4 interactions</strong> figuring out your preferred learning style. Here's how it works:
             </p>
 
             <div className="space-y-3">
