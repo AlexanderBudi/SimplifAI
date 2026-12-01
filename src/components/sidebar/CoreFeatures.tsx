@@ -13,7 +13,7 @@ import { useAppStore } from "@/lib/store";
 import type { ViewType } from "@/lib/store";
 
 const features = [
-  { name: "AI Assistant", icon: Zap, view: "chat" as ViewType, description: "Chat with Agnes" },
+  { name: "AI Assistant", icon: Zap, view: "chat" as ViewType, description: "Chat with SimplifAI" },
   { name: "Practice", icon: PenTool, view: "practice" as ViewType, description: "Test yourself" },
   { name: "Flashcards", icon: LayoutGrid, view: "flashcards" as ViewType, description: "Review terms" },
   { name: "Study Notes", icon: MessageSquare, view: "studyNotes" as ViewType, description: "Organize info" },

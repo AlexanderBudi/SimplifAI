@@ -104,7 +104,7 @@ export default function ChatView() {
           </div>
           <div>
             <h2 className="text-white font-semibold text-sm">
-              {activeLecture ? activeLecture.name : "Agnes AI Tutor"}
+              {activeLecture ? activeLecture.name : "SimplifAI Tutor"}
             </h2>
             <p className="text-[10px] flex items-center gap-1" style={{ color: "#64748b" }}>
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block" />
@@ -132,7 +132,7 @@ export default function ChatView() {
               </div>
               <div>
                 <h3 className="text-white font-semibold text-xl mb-2">
-                  {activeLecture ? `Start: ${activeLecture.name}` : "Hi there! I'm Agnes 👋"}
+                  {activeLecture ? `Start: ${activeLecture.name}` : "Hi there! I'm SimplifAI 👋"}
                 </h3>
                 <p className="text-sm max-w-sm leading-relaxed" style={{ color: "#64748b" }}>
                   {activeLecture
@@ -300,7 +300,7 @@ export default function ChatView() {
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
                 onKeyDown={handleKeyDown}
-                placeholder="Ask Agnes anything..."
+                placeholder="Ask SimplifAI anything..."
                 className="w-full bg-[#1a1a2e] text-white text-sm placeholder-gray-500 outline-none rounded-xl px-4 py-3 pr-12 border border-transparent focus:border-violet-500/50 transition-all duration-200"
               />
             </div>
@@ -322,7 +322,7 @@ export default function ChatView() {
 
           {/* Helper text */}
           <p className="text-[10px] text-center mt-2" style={{ color: "#374151" }}>
-            Agnes can make mistakes. Press Enter to send.
+            SimplifAI can make mistakes. Press Enter to send.
           </p>
         </div>
       </div>

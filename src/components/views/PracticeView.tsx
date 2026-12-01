@@ -572,7 +572,7 @@ export default function PracticeView() {
             ))}
             {/* Agnes Comment */}
             <div className="rounded-xl p-5 border text-center" style={{ backgroundColor: "rgba(139,92,246,0.08)", borderColor: "rgba(139,92,246,0.2)" }}>
-              <p className="text-sm leading-relaxed" style={{ color: "#c4b5fd" }}><strong>Agnes:</strong> {GRADDED_MOCK.agnesComment}</p>
+              <p className="text-sm leading-relaxed" style={{ color: "#c4b5fd" }}><strong>SimplifAI:</strong> {GRADDED_MOCK.agnesComment}</p>
             </div>
           </div>
         </div>
