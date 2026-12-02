@@ -113,7 +113,7 @@ export default function Mascot() {
           boxShadow: "0 4px 20px rgba(139, 92, 246, 0.4)",
           animation: "mascotFloat 3s ease-in-out infinite",
         }}
-        aria-label="Agnes AI Mascot"
+        aria-label="SimplifAI Mascot"
       >
         <Sparkles className="w-6 h-6 text-white" />
       </button>
@@ -156,7 +156,7 @@ export default function Mascot() {
                 {/* Text */}
                 <div className="flex-1">
                   <p className="text-sm font-medium text-white mb-1">
-                    Agnes AI
+                    SimplifAI
                   </p>
                   <p
                     className="text-xs leading-relaxed"

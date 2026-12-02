@@ -244,7 +244,7 @@ export default function OnboardingWizard() {
         {step === 1 && (
           <div className="space-y-8">
             <h2 className="text-2xl font-bold text-center" style={{ color: "#f1f5f9" }}>
-              Welcome to Agnes AI 👋
+              Welcome to SimplifAI 👋
             </h2>
             <p className="text-center text-sm" style={{ color: "#94a3b8" }}>
               Let's get to know you better to personalize your learning experience.

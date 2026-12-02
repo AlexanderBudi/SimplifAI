@@ -1,6 +1,6 @@
 "use client";
 
-const API_KEY_STORAGE_KEY = "***REMOVED***";
+const API_KEY_STORAGE_KEY = "agnes_ai_api_key";
 const API_BASE_URL = "https://apihub.agnes-ai.com/v1";
 
 /**
